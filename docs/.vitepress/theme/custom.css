@@ -1,0 +1,48 @@
+:root {
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+}
+
+.vp-doc {
+  line-height: 1.85;
+  font-size: 16px;
+}
+
+.vp-doc p {
+  margin: 1.05em 0;
+  text-align: left;
+  letter-spacing: 0.01em;
+}
+
+/* 时间戳胶囊美化：每段首句行内 code */
+.vp-doc p > code:first-child {
+  display: inline-block;
+  margin-right: 0.45em;
+  padding: 0.08em 0.45em;
+  font-size: 0.8em;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  color: var(--vp-c-text-2);
+  background-color: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 5px;
+  vertical-align: baseline;
+}
+
+.vp-doc .custom-block.info {
+  margin: 1.25em 0 1.8em;
+  line-height: 1.75;
+}
+
+.vp-doc strong {
+  color: var(--vp-c-text-1);
+}
+
+@media (max-width: 768px) {
+  .vp-doc {
+    font-size: 15.5px;
+    line-height: 1.8;
+  }
+}
